@@ -48,3 +48,6 @@ while (PT_SCHEDULE(my_task(&my_pt))) { /* other work */ }
   original library have been fully eliminated.
 - Each `PT_WAIT_*` / `PT_YIELD_*` continuation macro must be on its own source
   line within a protothread function, and its line number must be `<= UINT16_MAX`.
+
+## Original Source code
+the code base on [Adam Dunkels' Protothreads](https://dunkels.com/adam/pt/)
